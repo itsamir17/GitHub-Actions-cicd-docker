@@ -41,7 +41,7 @@ jobs:
         password: ${{ secrets.DOCKER_PASSWORD }}
          
   publish:
-    needs: build
+    needs: build-java
     runs-on: ubuntu-latest
     steps:
       - name: Publish
